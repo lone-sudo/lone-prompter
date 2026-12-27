@@ -1,0 +1,20 @@
+# Hook
+[Smile. Look at the camera.]
+I wanted to start making videos,
+but I kept freezing on camera.
+So I built my own teleprompter.
+
+# Demo
+[Point to the screen]
+It sits right under my camera,
+and my screen recorder can't see it.
+
+# Lesson
+The first version had a problem.
+Another app was already using my play shortcut.
+I changed the keys and tried again.
+
+# Close
+[Smile]
+I'm learning data engineering.
+Follow along and let's learn together.

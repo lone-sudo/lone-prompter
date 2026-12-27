@@ -1,0 +1,20 @@
+# Intro
+Today I'll show you a small Python trick.
+
+# Step 1
+[Type this slowly]
+We start with a list of files.
+```
+files = ["a.csv", "b.csv"]
+```
+
+# Step 2
+Now we loop through them.
+```
+for name in files:
+    print("Loading", name)
+```
+
+# Wrap up
+[Smile]
+Try it, and tell me what you build.
